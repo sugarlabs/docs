@@ -106,7 +106,7 @@ reflected on the repo.
   remove any other old versions of the bundle from `~activities-v4/bundles`, and trigger
   a rebuild of the static site using `rebuild-aslo` command, verify if your bundle is
   visible on https://v4.activities.sugarlabs.org . For more information, it is
-  recommended to take a look at the   [Activities4 wiki page](https://wiki.sugarlabs.org/go/Service/activities4)
+  recommended to take a look at the [Activities4 wiki page](https://wiki.sugarlabs.org/go/Service/activities4)
 
 ## Modifying Sugar
 
@@ -303,7 +303,7 @@ When testing activities;
 
 ## AI guidelines for Sugar Labs contributions
 
-Generative AI tools continue to evolved rapidly. They can be helpful
+Generative AI tools continue to evolve rapidly. They can be helpful
 in coding and they are being used to contribute code to our software
 repositories. As with using any tool, the code generated with AI is
 the responsibility of the contributor.

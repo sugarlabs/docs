@@ -19,7 +19,7 @@ would appear in the activity dist/ directory.
 
 Android stores app icons in different sizes: : 512x512, 144x144,
 96x96, 72x72, 48x48 . For details see
-<http://developer.android.com/guide/practices/ui_guidelines/icon_design_launcher.html>.
+<https://developer.android.com/studio/write/create-app-icons>.
 
 To convert an SVG icon to a PNG suitable as a launcher icon you can
 use the 'convert' command from <http://www.imagemagick.org>.

@@ -1,11 +1,14 @@
 # How Can I Help?
 ## Table Of Contents
-1.  [Prepare](#-prepare)
-2.  [Coding/Documentation/Quality Assurance](#-coding-documentation-and-quality-assurance)
-3.  [Design](#-design)
-4.  [Marketing/Outreach](#-marketingoutreach)
-5.  [Important Links](#-important-sugar-labs-links)
-5.  [I'm Stuck!](#IM-STUCK)
+  - [ Prepare](#-prepare)
+    - [Music Blocks](#music-blocks)
+    - [Sugarizer](#sugarizer)
+    - [Sugar Desktop](#sugar-desktop)
+  - [ Coding, Documentation and Quality Assurance](#-coding-documentation-and-quality-assurance)
+  - [ Design](#-design)
+  - [ Marketing/Outreach](#-marketingoutreach)
+  - [ Important Sugar Labs Links](#-important-sugar-labs-links)
+  - [I'm Stuck!](#im-stuck)
 
 ## <a name="PREPARE"></a> Prepare
 Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sugar Desktop.
@@ -14,7 +17,7 @@ Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sug
 ### Music Blocks
 
 <table style="width:100%; border-collapse:collapse">
-  <tbody><tr>
+  <tr>
     <th style="border: 2px black solid">Your Equipment</th>
     <th style="border: 2px black solid">Your Operating System</th>
     <th style="border: 2px black solid">Recommendations</th>
@@ -29,13 +32,13 @@ Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sug
     <td style="border: 2px black solid">Any</td> 
     <td style="border: 2px black solid">Test Music Blocks on the <a href="https://musicblocks.sugarlabs.org/">Music Blocks</a> web site from your computer, tablet, or phone.</td>
   </tr>
-</tbody></table>
+</table>
 
 
 ### Sugarizer
 
 <table style="width:100%; border-collapse:collapse">
-  <tbody><tr>
+  <tr>
     <th style="border: 2px black solid">Your Equipment</th>
     <th style="border: 2px black solid">Your Operating System</th>
     <th style="border: 2px black solid">Recommendations</th>
@@ -48,19 +51,19 @@ Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sug
   <tr>
     <td style="border: 2px black solid">You have a tablet or phone</td>
     <td style="border: 2px black solid">Android</td> 
-    <td style="border: 2px black solid">Install the <a href="https://sugarizer.org/">Sugarizer</a> app from Google Play.</td>
+    <td style="border: 2px black solid">Install the <a href="https://play.google.com/store/apps/details?id=org.olpc_france.sugarizer">Sugarizer</a> app from Google Play.</td>
   </tr>
   <tr>
     <td style="border: 2px black solid">You have a tablet or phone</td>
     <td style="border: 2px black solid">iOS</td> 
-    <td style="border: 2px black solid">Install the <a href="https://sugarizer.org/">Sugarizer</a> app from the App Store.</td>
+    <td style="border: 2px black solid">Install the <a href="https://apps.apple.com/us/app/sugarizer/id978495303/">Sugarizer</a> app from the App Store.</td>
   </tr>
   <tr>
     <td style="border: 2px black solid">You have just a browser</td>
     <td style="border: 2px black solid">Any</td> 
     <td style="border: 2px black solid">Test Sugarizer on the <a href="https://try.sugarizer.org/">Sugarizer</a> web site.</td>
   </tr>
-</tbody></table>
+</table>
 
   * [Complete the activity development tutorial](https://github.com/llaske/sugarizer/blob/master/docs/tutorial.md)
  
@@ -74,7 +77,7 @@ Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sug
   </tr>
   <tr>
     <td style="border: 2px black solid">You have only one computer and don't want to erase it</td>
-    <td style="border: 2px black solid">Linux, Windows, macOS, or iOS</td> 
+    <td style="border: 2px black solid">Linux, Windows or macOS</td> 
     <td style="border: 2px black solid">Install virtualisation software, make a new virtual machine and install <a href="https://wiki.sugarlabs.org/go/Live_Build">Sugar Live Build</a>, <a href="https://wiki.sugarlabs.org/go/SoaS">Sugar on a Stick</a>, <a href="https://wiki.sugarlabs.org/go/Ubuntu">Ubuntu</a>, <a href="https://wiki.sugarlabs.org/go/Fedora">Fedora</a>, or <a href="https://wiki.sugarlabs.org/go/Debian">Debian</a>.</td>
   </tr>
   <tr>
@@ -89,18 +92,18 @@ Before contributing to Sugar Labs, you should use Music Blocks, Sugarizer or Sug
   </tr>
 </table>
 
-  * Learn how to use Sugar and activities, see [Help](https://help.sugarlabs.org/),
-  * [Setup a development environment](https://github.com/sugarlabs/sugar/blob/master/docs/development-environment.md)
+  * Learn how to use Sugar and activities, see [Help](https://help.sugarlabs.org/).
+  * [Set up a development environment](https://github.com/sugarlabs/sugar/blob/master/docs/development-environment.md)
 
 
 ## <a name="OUTREACHY-GSOC"></a> Coding, Documentation and Quality Assurance
-Coding, documentation and quality assurance is important - it is required everywhere from producing new software, rolling out new features, maintaining and upgrading current releases, distributing instructions for others to know how to operate the software, and ensuring that others can use software without any problem.
+Coding, documentation and quality assurance are important - they are required everywhere from producing new software, rolling out new features, maintaining and upgrading current releases, distributing instructions for others to know how to operate the software, and ensuring that others can use software without any problem.
 
   * We have critical projects listed under the [Projects Tab](https://github.com/orgs/sugarlabs/projects), including porting to GTK 3 and migrating to Python 3. These are great places for Python programmers to jump in.
   * We have mentoring opportunities through our participation in programs such as [Google Summer Of Code](https://github.com/sugarlabs/GSoC). Please note that only experienced community members can be mentors.
   * Another way you can contribute to Sugar Labs is the [Release Engineer's Feature Tracking page](https://wiki.sugarlabs.org/go/Features). These are features proposed and implemented by other Sugar Labs community contributors. The progress of the feature is also indicated in the page - please contribute to tasks which are "In Progress".
-  * You can test Sugar and Activities and familiarise yourself with Sugar, making a note of where your expectation is betrayed by your observations, then seek feedback from others to learn if your expectation was right, and post inconsistencies to the corresponding GitHub repository issues page, [Wiki](https://wiki.sugarlabs.org), or mailing list [sugar-devel@lists.laptop.org][2],
-  * You can go to a specific GitHub repository and work on the bugs in the source code.  Choose the "Issues" tabs and work through the various issues listed in it. The main Sugar Labs GitHub Repositories are listed in the "Important Sugar Labs Links".
+  * You can test Sugar and Activities and familiarise yourself with Sugar, making a note of where your expectation is betrayed by your observations, then seek feedback from others to learn if your expectation was right, and post inconsistencies to the corresponding GitHub repository issues page, [Wiki](https://wiki.sugarlabs.org), or mailing list [sugar-devel][3].
+  * You can go to a specific GitHub repository and work on the bugs in the source code. Choose the "Issues" tab (for example, [musicblocks issues](https://github.com/sugarlabs/musicblocks/issues)) and work through the various issues listed in it. The main Sugar Labs GitHub repositories are listed in [Important Sugar Labs Links](#-important-sugar-labs-links).
   * You can write documentation, see the [Wiki](https://wiki.sugarlabs.org), the [Help Activity](https://wiki.sugarlabs.org/go/Activities/Help/Contribute) which is kept in the [Help](https://github.com/godiard/help-activity) repository, and this [developer documentation](docs.md).
   * You can update web sites, see [www.sugarlabs.org](https://www.sugarlabs.org/) which is kept in the [www-sugarlabs](https://github.com/sugarlabs/www-sugarlabs) repository.
   * You can choose to write your own [desktop activity][1] or write your own [web activity][5].
@@ -114,14 +117,14 @@ Design is also crucial to Sugar Labs - it is where new ideas and initiatives are
 ## <a name="MARKETING-OUTREACH"></a> Marketing/Outreach
 You can help to increase the number of Sugar Labs users through -
 
-  * Write translations, see [Translation Team](https://wiki.sugarlabs.org/go/Translation_Team) and [translate.sugarlabs.org](https://translate.sugarlabs.org/), thereby the user experience of users speaking other languages.
+  * Write translations, see [Translation Team](https://wiki.sugarlabs.org/go/Translation_Team) and [translate.sugarlabs.org](https://translate.sugarlabs.org/), thereby improving the experience of users speaking other languages.
   * Publish blogs and detail your experience using Sugar Labs software, introducing more people to use Sugar Labs software.
   * Design and execute lesson plans to introduce more children and youth to Sugar Labs, either in schools, outside school or in an informal setting.
 
 ## <a name="IMPORTANT-LINKS"></a> Important Sugar Labs Links
 The links listed below are of important Sugar Labs code repositories, wiki and website. Some of the code repositories are based under the Sugar Labs GitHub Organisation, while others are not.
 
-__Github Organisation Page__
+__GitHub Organisation Page__
 
   * [Sugar Labs](https://github.com/sugarlabs)
 
@@ -153,7 +156,7 @@ Well, don't worry; there are real people here who will try to help you. Some
 ways to get in touch with real people are:
 
 * [Hang out on the Matrix channel](https://matrix.to/#/#sugar:matrix.org).
-* [Send an email on the mailing list][3]
+* [Send an email on the mailing list][3].
 
 
 [1]: desktop-activity.md
